@@ -22,8 +22,7 @@ A complete inventory management system built in Java using Object-Oriented Progr
 ## 🛠️ How to Open the Project
 
 ```bash
-# Clone the repository
-git clone https://github.com/bruno-moura-2804/ControleDeSistemaDeEstoque.git
+
 
 # Navigate into the project folder
 cd ControleDeSistemaDeEstoque
